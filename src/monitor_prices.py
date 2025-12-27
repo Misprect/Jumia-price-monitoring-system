@@ -1,6 +1,6 @@
 import pandas as pd
 
-def detect_price_changes(hostory_df: pd.DataFrame, today: str, yesterday: str) -> pd.DataFrame:
+def detect_price_changes(history_df: pd.DataFrame, today: str, yesterday: str) -> pd.DataFrame:
     df_today = history_df[history_df["scrape_date"] == today].copy()
     df_yday = history_df[history_df["scrape_date"] == yesterday].copy()
 
